@@ -2,10 +2,10 @@
 # Olá, eu sou o Roberto Carlos
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FCA311&center=true&vCenter=true&width=500&lines=T%C3%A9cnico+em+Desenvolvimento+de+Sistemas;Python+%7C+Flask+%7C+Desenvolvimento+Web" alt="Typing SVG"></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FCA311&center=true&vCenter=true&width=500&lines=T%C3%A9cnico+em+Desenvolvimento+de+Sistemas;Python+%7C+Front-End+%7C+Desenvolvimento+Web" alt="Typing SVG"></a>
 </p>
 
-Sou de Teresina-PI e técnico em Desenvolvimento de Sistemas pelo IFPI. Tenho interesse em estágio e oportunidades em TI e desenvolvimento web.
+Sou de Teresina-PI e técnico em Desenvolvimento de Sistemas. Tenho interesse em estágio e oportunidades em TI e desenvolvimento web.
 
 ## Projetos e experiências
 
